@@ -1,5 +1,5 @@
 // Tatami Hispano - JKAnime (Spanish) adapter for Synthetiq Player.
-// Contract V3: searchResults -> extractDetails -> extractEpisodes -> extractStreamUrl, plus discoveryHome/discoveryFeed.
+// Contract V4: searchResults -> extractDetails -> extractEpisodes -> extractStreamUrl, plus discoveryHome/discoveryFeed.
 
 var BASE = "https://jkanime.net";
 var UA = "Mozilla/5.0 (Linux; Android 14) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Mobile Safari/537.36";

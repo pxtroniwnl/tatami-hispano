@@ -1,6 +1,6 @@
 # Tatami Hispano
 
-Módulo de Synthetiq Player (contrato V3) para el catálogo de **JKAnime**: búsqueda, ficha,
+Módulo de Synthetiq Player (contrato V4) para el catálogo de **JKAnime**: búsqueda, ficha,
 episodios y HLS en español (sub o latino, según lo que tenga la fuente).
 
 ## Instalar
@@ -16,10 +16,10 @@ La app solo acepta repositorios, no ZIP sueltos:
 ```bash
 node --check tatami-hispano/index.js   # sintaxis
 node tools/verify.mjs                  # prueba real contra JKAnime (búsqueda, ficha, episodios, HLS)
-python3 tools/package.py 0.1.2 3       # genera el ZIP del módulo y el bundle, imprime los sha256
+python3 tools/package.py 0.1.3 4       # genera el ZIP del módulo y el bundle, imprime los sha256
 ```
 
-`sha256` actual: `a26f0d62763ecfeeeb2e107d761e9500df9e821848d1a183feb27e2779727e13`
+`sha256` actual: `d3212c104daffbfe100ce0ab0e15c8a13a87aadc50d75287ecc9d787fdf15fd1`
 
 ## Qué cubre y qué no
 
