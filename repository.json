@@ -1,9 +1,17 @@
 {
   "schemaVersion": 1,
-  "repositoryId": "tatami-hispano",
+  "repositoryId": "tatami-hispano-repository",
   "name": "Tatami Hispano",
   "enabled": true,
   "publishedAtMs": 1796551200000,
+  "bundle": {
+    "version": 1,
+    "minAppVersion": "9.0.0",
+    "packageUrl": "https://raw.githubusercontent.com/pxtroniwnl/tatami-hispano/5116e11800a5b37fb27b2efc476c9e8215df92ac/Tatami-Hispano-Bundle-1.zip",
+    "packagePath": "/pxtroniwnl/tatami-hispano/5116e11800a5b37fb27b2efc476c9e8215df92ac/Tatami-Hispano-Bundle-1.zip",
+    "sha256": "683f4568daefa25b8c7eb23cf0a62c12f058f7f9a30eadf2b8a54b362735a45a",
+    "signature": ""
+  },
   "modules": [
     {
       "moduleId": "tatami-hispano",
@@ -12,19 +20,22 @@
       "moduleIdentityNumber": 3117,
       "contentType": "video",
       "version": "0.1.0",
-      "packageUrl": "https://raw.githubusercontent.com/pxtroniwnl/tatami-hispano/main/tatami-hispano-0.1.0.zip",
-      "packagePath": "/pxtroniwnl/tatami-hispano/main/tatami-hispano-0.1.0.zip",
+      "minAppVersion": "9.0.0",
+      "packageUrl": "https://raw.githubusercontent.com/pxtroniwnl/tatami-hispano/5116e11800a5b37fb27b2efc476c9e8215df92ac/tatami-hispano-0.1.0.zip",
+      "packagePath": "/pxtroniwnl/tatami-hispano/5116e11800a5b37fb27b2efc476c9e8215df92ac/tatami-hispano-0.1.0.zip",
       "sha256": "861550757a8cdfa1d64ab8d2c63027934e4f941fc0109c002f8b7634118d89c5",
+      "signature": "",
+      "publishedAtMs": 1796551200000,
       "presentation": {
         "category": "Anime",
         "purpose": "Anime en español",
         "language": "Spanish (Castellano / Latino)",
-        "iconUrl": ""
+        "languages": ["sub", "dub"]
       },
-      "publishedAtMs": 1796551200000,
       "changelog": [
         "0.1.0: JKAnime con búsqueda, fichas, episodios y HLS. Berserk 1997 incluido; idioma según la fuente."
       ]
     }
-  ]
+  ],
+  "signature": ""
 }
