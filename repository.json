@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "repositoryId": "tatami-hispano",
+  "name": "Tatami Hispano",
+  "enabled": true,
+  "publishedAtMs": 1796551200000,
+  "modules": [
+    {
+      "moduleId": "tatami-hispano",
+      "moduleFamilyId": "tatami_hispano",
+      "moduleIdentity": "SP-VID-3117-TATAMI-HISPANO",
+      "moduleIdentityNumber": 3117,
+      "contentType": "video",
+      "version": "0.1.0",
+      "packageUrl": "https://raw.githubusercontent.com/pxtroniwnl/tatami-hispano/main/tatami-hispano-0.1.0.zip",
+      "packagePath": "/pxtroniwnl/tatami-hispano/main/tatami-hispano-0.1.0.zip",
+      "sha256": "861550757a8cdfa1d64ab8d2c63027934e4f941fc0109c002f8b7634118d89c5",
+      "presentation": {
+        "category": "Anime",
+        "purpose": "Anime en español",
+        "language": "Spanish (Castellano / Latino)",
+        "iconUrl": ""
+      },
+      "publishedAtMs": 1796551200000,
+      "changelog": [
+        "0.1.0: JKAnime con búsqueda, fichas, episodios y HLS. Berserk 1997 incluido; idioma según la fuente."
+      ]
+    }
+  ]
+}

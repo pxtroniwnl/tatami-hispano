@@ -1,0 +1,21 @@
+{
+  "id": "tatami-hispano",
+  "name": "Tatami Hispano — Anime en español",
+  "contentType": "video",
+  "contractVersion": 3,
+  "moduleVersion": "0.1.0",
+  "moduleFamilyId": "tatami_hispano",
+  "moduleIdentity": "SP-VID-3117-TATAMI-HISPANO",
+  "moduleIdentityNumber": 3117,
+  "releaseTrack": "beta",
+  "config": {
+    "baseUrl": "https://jkanime.net",
+    "runtime": { "mode": "local", "entry": "index.js" },
+    "caps": {
+      "homeMaxResults": 30,
+      "maxResponseBytes": 2097152,
+      "timeoutMs": 20000,
+      "maxConcurrentRequests": 2
+    }
+  }
+}
