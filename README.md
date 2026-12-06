@@ -5,9 +5,11 @@ episodios y HLS en español (sub o latino, según lo que tenga la fuente).
 
 ## Instalar
 
-1. Copiá `tatami-hispano-0.1.0.zip` al iPhone.
-2. Ajustes → Modules & sources → Add module → importá el ZIP.
-3. Activá el módulo y buscá un título.
+La app solo acepta repositorios, no ZIP sueltos:
+
+1. Ajustes → Contenido y fuentes → Avanzado → **+** (Module repositories).
+2. Pegá `https://raw.githubusercontent.com/pxtroniwnl/tatami-hispano/main/repository.json`
+3. Instalá "Tatami Hispano" y activalo.
 
 ## Construir y verificar
 
