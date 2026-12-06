@@ -16,10 +16,10 @@ La app solo acepta repositorios, no ZIP sueltos:
 ```bash
 node --check tatami-hispano/index.js   # sintaxis
 node tools/verify.mjs                  # prueba real contra JKAnime (búsqueda, ficha, episodios, HLS)
-python3 tools/package.py 0.1.0         # genera el ZIP e imprime el sha256
+python3 tools/package.py 0.1.2 3       # genera el ZIP del módulo y el bundle, imprime los sha256
 ```
 
-`sha256` actual: `861550757a8cdfa1d64ab8d2c63027934e4f941fc0109c002f8b7634118d89c5`
+`sha256` actual: `a26f0d62763ecfeeeb2e107d761e9500df9e821848d1a183feb27e2779727e13`
 
 ## Qué cubre y qué no
 
@@ -34,7 +34,7 @@ python3 tools/package.py 0.1.0         # genera el ZIP e imprime el sha256
 ## Testing
 
 - `node tools/verify.mjs`: checks contra el sitio real. Todos pasan (Berserk 1 y 25 con
-  descarga del primer segmento, película, One Piece con 1180 episodios, y rechazo de Dub en
+  descarga del primer segmento, película, One Piece con 1180 episodios, Inicio con últimos episodios, y rechazo de Dub en
   un título sin doblaje).
 - Tester oficial (`kas021/synthetiq-module-tester`): `PASS`, `PLAYBACK_UNVERIFIED` (ese
   tester no ejecuta código ni prueba reproducción; lo de arriba sí descarga bytes reales).

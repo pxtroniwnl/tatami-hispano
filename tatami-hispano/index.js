@@ -1,5 +1,5 @@
 // Tatami Hispano - JKAnime (Spanish) adapter for Synthetiq Player.
-// Contract V3: searchResults -> extractDetails -> extractEpisodes -> extractStreamUrl.
+// Contract V3: searchResults -> extractDetails -> extractEpisodes -> extractStreamUrl, plus discoveryHome/discoveryFeed.
 
 var BASE = "https://jkanime.net";
 var UA = "Mozilla/5.0 (Linux; Android 14) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Mobile Safari/537.36";
@@ -180,4 +180,44 @@ globalThis.extractStreamUrl = async function (episodeHref, language) {
     }
   }
   throw new Error("No se encontró un HLS en el reproductor de la fuente");
+};
+
+// Home: latest-episode cards from the "animes" tab of the JKAnime front page, mapped to series refs.
+async function homeCards() {
+  var html = await getText(BASE + "/");
+  var start = html.indexOf('id="animes"');
+  if (start < 0) return [];
+  var end = html.indexOf('class="tab-pane', start + 20);
+  var scope = html.slice(start, end > 0 ? end : undefined);
+  var re = /<a href="https:\/\/jkanime\.net\/([a-z0-9-]+)\/[^"]*"[\s\S]*?data-animepic="([^"]*)"[\s\S]*?<h5 class="strlimit card-title">([\s\S]*?)<\/h5>/g;
+  var seen = {};
+  var cards = [];
+  var m;
+  while ((m = re.exec(scope)) !== null) {
+    if (seen[m[1]]) continue;
+    seen[m[1]] = true;
+    var href = BASE + "/" + m[1] + "/";
+    cards.push({ id: href, href: href, title: stripTags(m[3]), image: m[2] });
+    if (cards.length >= 30) break;
+  }
+  return cards;
+}
+
+globalThis.discoveryHome = async function () {
+  try {
+    var items = await homeCards();
+    if (!items.length) return { sections: [] };
+    return {
+      sections: [
+        { id: "th-latest", title: "Últimos episodios", style: "poster", items: items, viewAll: { mode: "feed", feedId: "latest" } },
+      ],
+    };
+  } catch (_) {
+    return { sections: [] };
+  }
+};
+
+// shortcut: single page only, the JKAnime front page does not paginate; use /directorio if "ver todo" needs more.
+globalThis.discoveryFeed = async function (feedId, page) {
+  return { feedId: feedId || "latest", page: 1, items: await homeCards(), hasMore: false };
 };

@@ -3,15 +3,15 @@
   "repositoryId": "tatami-hispano-repository",
   "name": "Tatami Hispano",
   "enabled": true,
-  "publishedAtMs": 1796551200000,
+  "publishedAtMs": 1796579522000,
   "signature": "",
-  "testingIdentity": "tatami-hispano-v1:0.1.1:22908cb829487e86a95f8c2e14d2ebb13e3d7660fd62a504c675b3b6a1b6c779",
+  "testingIdentity": "tatami-hispano-v1:0.1.2:a26f0d62763ecfeeeb2e107d761e9500df9e821848d1a183feb27e2779727e13",
   "bundle": {
-    "version": 2,
+    "version": 3,
     "minAppVersion": "9.0.112",
-    "packageUrl": "https://github.com/pxtroniwnl/tatami-hispano/releases/download/v0.1.1/Tatami-Hispano-Bundle-2.zip",
-    "packagePath": "/pxtroniwnl/tatami-hispano/releases/download/v0.1.1/Tatami-Hispano-Bundle-2.zip",
-    "sha256": "b5fa6b6fb006cebf42438316d6bcc00403848c46c3fc74601784f953359a7259",
+    "packageUrl": "https://github.com/pxtroniwnl/tatami-hispano/releases/download/v0.1.2/Tatami-Hispano-Bundle-3.zip",
+    "packagePath": "/pxtroniwnl/tatami-hispano/releases/download/v0.1.2/Tatami-Hispano-Bundle-3.zip",
+    "sha256": "3d5ede6aff70471fbc8577d4844a6ef3fb82a078fd1bb1481973edfce7b84efb",
     "signature": ""
   },
   "modules": [
@@ -21,13 +21,13 @@
       "moduleIdentity": "SP-VID-9107-TATAMI-HISPANO-TEST",
       "moduleIdentityNumber": 9107,
       "contentType": "video",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "minAppVersion": "9.0.112",
-      "packageUrl": "https://github.com/pxtroniwnl/tatami-hispano/releases/download/v0.1.1/tatami-hispano-0.1.1.zip",
-      "packagePath": "/pxtroniwnl/tatami-hispano/releases/download/v0.1.1/tatami-hispano-0.1.1.zip",
-      "sha256": "22908cb829487e86a95f8c2e14d2ebb13e3d7660fd62a504c675b3b6a1b6c779",
+      "packageUrl": "https://github.com/pxtroniwnl/tatami-hispano/releases/download/v0.1.2/tatami-hispano-0.1.2.zip",
+      "packagePath": "/pxtroniwnl/tatami-hispano/releases/download/v0.1.2/tatami-hispano-0.1.2.zip",
+      "sha256": "a26f0d62763ecfeeeb2e107d761e9500df9e821848d1a183feb27e2779727e13",
       "signature": "",
-      "publishedAtMs": 1796551200000,
+      "publishedAtMs": 1796579522000,
       "presentation": {
         "category": "Anime",
         "purpose": "Anime en español",
@@ -35,6 +35,7 @@
         "languages": ["sub", "dub"]
       },
       "changelog": [
+        "0.1.2: Inicio con los últimos episodios de JKAnime.",
         "0.1.1: JKAnime con búsqueda, fichas, episodios y HLS. Berserk 1997 incluido; idioma según la fuente."
       ]
     }

@@ -97,5 +97,16 @@ check("film stream resolves", filmStream.streamType === "hls");
 const longSeries = await sandbox.extractEpisodes("https://jkanime.net/one-piece/");
 check("one piece episode count", longSeries.length > 1100, `${longSeries.length}`);
 
+console.log("== home");
+const home = await sandbox.discoveryHome();
+const latest = home.sections[0];
+check("home has a section", !!latest, `${home.sections.length} sections`);
+check("home section has >= 10 series", latest && latest.items.length >= 10, latest && `${latest.items.length} items`);
+check("home items are series refs", latest && latest.items.every((i) => /^https:\/\/jkanime\.net\/[a-z0-9-]+\/$/.test(i.href) && i.image.startsWith("https://")));
+const homeDetails = await sandbox.extractDetails(latest.items[0].href);
+check("home item opens details", !!homeDetails.title, homeDetails.title);
+const feed = await sandbox.discoveryFeed("latest", 1);
+check("feed returns items", feed.items.length >= 10 && feed.hasMore === false, `${feed.items.length}`);
+
 console.log(`\n${failures === 0 ? "ALL PASSED" : failures + " FAILURE(S)"}`);
 process.exit(failures === 0 ? 0 : 1);
