@@ -4,41 +4,39 @@
   "name": "Tatami Hispano",
   "enabled": true,
   "publishedAtMs": 1796551200000,
+  "signature": "",
+  "testingIdentity": "tatami-hispano-v1:0.1.1:22908cb829487e86a95f8c2e14d2ebb13e3d7660fd62a504c675b3b6a1b6c779",
   "bundle": {
-    "version": 1,
-    "minAppVersion": "9.0.0",
-    "packageUrl": "https://github.com/pxtroniwnl/tatami-hispano/releases/download/v0.1.0/Tatami-Hispano-Bundle-1.zip",
-    "packagePath": "/pxtroniwnl/tatami-hispano/releases/download/v0.1.0/Tatami-Hispano-Bundle-1.zip",
-    "sha256": "683f4568daefa25b8c7eb23cf0a62c12f058f7f9a30eadf2b8a54b362735a45a",
+    "version": 2,
+    "minAppVersion": "9.0.112",
+    "packageUrl": "https://github.com/pxtroniwnl/tatami-hispano/releases/download/v0.1.1/Tatami-Hispano-Bundle-2.zip",
+    "packagePath": "/pxtroniwnl/tatami-hispano/releases/download/v0.1.1/Tatami-Hispano-Bundle-2.zip",
+    "sha256": "b5fa6b6fb006cebf42438316d6bcc00403848c46c3fc74601784f953359a7259",
     "signature": ""
   },
   "modules": [
     {
-      "moduleId": "tatami-hispano",
-      "moduleFamilyId": "tatami_hispano",
-      "moduleIdentity": "SP-VID-3117-TATAMI-HISPANO",
-      "moduleIdentityNumber": 3117,
+      "moduleId": "tatami-hispano-v1",
+      "moduleFamilyId": "tatami_hispano_v1",
+      "moduleIdentity": "SP-VID-9107-TATAMI-HISPANO-TEST",
+      "moduleIdentityNumber": 9107,
       "contentType": "video",
-      "version": "0.1.0",
-      "minAppVersion": "9.0.0",
-      "packageUrl": "https://github.com/pxtroniwnl/tatami-hispano/releases/download/v0.1.0/tatami-hispano-0.1.0.zip",
-      "packagePath": "/pxtroniwnl/tatami-hispano/releases/download/v0.1.0/tatami-hispano-0.1.0.zip",
-      "sha256": "861550757a8cdfa1d64ab8d2c63027934e4f941fc0109c002f8b7634118d89c5",
+      "version": "0.1.1",
+      "minAppVersion": "9.0.112",
+      "packageUrl": "https://github.com/pxtroniwnl/tatami-hispano/releases/download/v0.1.1/tatami-hispano-0.1.1.zip",
+      "packagePath": "/pxtroniwnl/tatami-hispano/releases/download/v0.1.1/tatami-hispano-0.1.1.zip",
+      "sha256": "22908cb829487e86a95f8c2e14d2ebb13e3d7660fd62a504c675b3b6a1b6c779",
       "signature": "",
       "publishedAtMs": 1796551200000,
       "presentation": {
         "category": "Anime",
         "purpose": "Anime en español",
         "language": "Spanish (Castellano / Latino)",
-        "languages": [
-          "sub",
-          "dub"
-        ]
+        "languages": ["sub", "dub"]
       },
       "changelog": [
-        "0.1.0: JKAnime con búsqueda, fichas, episodios y HLS. Berserk 1997 incluido; idioma según la fuente."
+        "0.1.1: JKAnime con búsqueda, fichas, episodios y HLS. Berserk 1997 incluido; idioma según la fuente."
       ]
     }
-  ],
-  "signature": ""
+  ]
 }
